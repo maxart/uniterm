@@ -1,0 +1,13 @@
+────────────────────────────────────────────────────────────────
+ Approval 1 of 2
+
+ $  git diff --stat in .
+
+ [1mRun this command?[22m
+ Not in allowlist: git diff
+  → [1mRun (once)[22m (y)
+    Add Shell(git diff) to allowlist? (tab)
+    Run Everything (shift+tab)
+    Skip & tell the agent what to do instead (esc or n)
+
+ ←/→ to switch approval
