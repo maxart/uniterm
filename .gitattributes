@@ -1,0 +1,5 @@
+# Preserve captured PTY bytes, including carriage returns and terminal escapes.
+/crates/uniterm-server/tests/fixtures/approval/*.ansi binary
+
+# The Windows binary embeds this script verbatim for Git Bash.
+/completions/*.bash text eol=lf
