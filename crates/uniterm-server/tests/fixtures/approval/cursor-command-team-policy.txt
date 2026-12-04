@@ -1,0 +1,7 @@
+────────────────────────────────────────────────────────────────────────────────
+ $  rm -rf /tmp/uniterm-cursor-approval-test && mkdir -p /tmp/uniterm-cursor-approval-test in .
+
+ Run this command?
+ Not in allowlist: mkdir • Delete protection is enabled • Not in team allowlist: rm -rf /tmp/uniterm-cursor-approval-test, mkdir -p /tmp/uniterm-cursor-approval-test
+  → Run (once) (y)
+    Skip & tell the agent what to do instead (esc or n)
