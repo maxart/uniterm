@@ -1,0 +1,14 @@
+────────────────────────────────────────────────────────────────
+ Approval 1 of 2
+
+ $  git diff main...origin/fix/cursor-neon-auto-approve-v129 in
+    .
+
+ Run this command?
+ Not in allowlist: git diff
+  → Run (once) (y)
+    Add Shell(git diff) to allowlist? (tab)
+    Run Everything (shift+tab)
+    Skip & tell the agent what to do instead (esc or n)
+
+ ←/→ to switch approval
