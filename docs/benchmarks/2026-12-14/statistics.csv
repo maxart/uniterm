@@ -1,0 +1,109 @@
+metric,unit,classification,contender,median,min,max
+server_startup_ready,ms,core,uniterm,6.005856,5.520275,6.0100370000000005
+server_startup_ready,ms,core,herdr,48.12036400000001,47.829806,49.157543000000004
+server_startup_ready,ms,core,tmux,9.423912000000001,9.367635,9.494198
+control_command_latency,ms,core,uniterm,0.49878449999999996,0.4982585,0.508748
+control_command_latency,ms,core,herdr,0.785744,0.7843655,0.7890425
+control_command_latency,ms,core,tmux,0.8674295000000001,0.794548,1.090101
+daemon_idle_cohort_cpu,% core,core,uniterm,0.0,0.0,0.0
+daemon_idle_cohort_cpu,% core,core,herdr,0.15999122573719943,0.15665792624681005,0.15999249104095278
+daemon_idle_cohort_cpu,% core,core,tmux,0.0,0.0,0.0
+daemon_idle_cohort_rss,KiB,core,uniterm,16400.0,16344.0,16444.0
+daemon_idle_cohort_rss,KiB,core,herdr,26588.0,26568.0,26600.0
+daemon_idle_cohort_rss,KiB,core,tmux,9948.0,9924.0,10060.0
+foreground_idle_cohort_cpu,% core,core,uniterm,0.0,0.0,0.0
+foreground_idle_cohort_cpu,% core,core,herdr,0.5499724251030692,0.5299745179418865,0.5533017672959856
+foreground_idle_cohort_cpu,% core,core,tmux,0.0033331525386954297,0.0033331487598318938,0.0033331699935821306
+foreground_idle_cohort_rss,KiB,core,uniterm,24664.0,24656.0,24688.0
+foreground_idle_cohort_rss,KiB,core,herdr,42320.0,42316.0,42360.0
+foreground_idle_cohort_rss,KiB,core,tmux,14988.0,14748.0,15056.0
+terminal_input_to_visible,ms,core,uniterm,2.120593,2.1196995000000003,2.1217235
+terminal_input_to_visible,ms,core,herdr,4.1766945,4.1444335,4.1772885
+terminal_input_to_visible,ms,core,tmux,2.1464905,2.1173794999999997,2.456942
+terminal_output_completion,ms,core,uniterm,162.447366,151.521366,163.3743185
+terminal_output_completion,ms,core,herdr,174.2640765,173.257808,175.243459
+terminal_output_completion,ms,core,tmux,223.539081,221.3820855,227.6203615
+binary_size,bytes,context,uniterm,16198112.0,16198112.0,16198112.0
+binary_size,bytes,context,herdr,30285672.0,30285672.0,30285672.0
+binary_size,bytes,context,tmux,1654072.0,1654072.0,1654072.0
+client_render_output,bytes,context,uniterm,10578.5,10018.0,10848.5
+client_render_output,bytes,context,herdr,27437.5,27403.5,27584.0
+client_render_output,bytes,context,tmux,743014.0,703211.0,842692.0
+daemon_idle_root_cpu,% core,context,uniterm,0.0,0.0,0.0
+daemon_idle_root_cpu,% core,context,herdr,0.15999122573719943,0.15665792624681005,0.15999249104095278
+daemon_idle_root_cpu,% core,context,tmux,0.0,0.0,0.0
+daemon_idle_root_rss,KiB,context,uniterm,12024.0,11904.0,12028.0
+daemon_idle_root_rss,KiB,context,herdr,22204.0,22196.0,22208.0
+daemon_idle_root_rss,KiB,context,tmux,5560.0,5504.0,5572.0
+foreground_idle_root_cpu,% core,context,uniterm,0.0,0.0,0.0
+foreground_idle_root_cpu,% core,context,herdr,0.5499724251030692,0.5299745179418865,0.5533017672959856
+foreground_idle_root_cpu,% core,context,tmux,0.0033331525386954297,0.0033331487598318938,0.0033331699935821306
+foreground_idle_root_rss,KiB,context,uniterm,20216.0,20124.0,20224.0
+foreground_idle_root_rss,KiB,context,herdr,37860.0,37836.0,37876.0
+foreground_idle_root_rss,KiB,context,tmux,10508.0,10300.0,10540.0
+isolated_state_size,bytes,context,uniterm,1811148.0,1811148.0,1811148.0
+isolated_state_size,bytes,context,herdr,5552.0,5552.0,5552.0
+isolated_state_size,bytes,context,tmux,0.0,0.0,0.0
+live_suite_shutdown,ms,context,uniterm,31.861239,30.501399,31.879209
+live_suite_shutdown,ms,context,herdr,306.55654100000004,305.255239,307.340697
+live_suite_shutdown,ms,context,tmux,14.589783,12.317821,15.332949000000001
+multiclient_3_idle_cohort_cpu,% core,context,uniterm,0.0,0.0,0.0
+multiclient_3_idle_cohort_cpu,% core,context,herdr,1.0899486990612297,1.0599508354842357,1.1032669519820768
+multiclient_3_idle_cohort_cpu,% core,context,tmux,0.006666311805867713,0.006666286993623976,0.0066663380194021534
+multiclient_3_idle_cohort_rss,KiB,context,uniterm,38312.0,38244.0,40280.0
+multiclient_3_idle_cohort_rss,KiB,context,herdr,72552.0,72312.0,72764.0
+multiclient_3_idle_cohort_rss,KiB,context,tmux,24860.0,24688.0,24876.0
+multiclient_3_idle_root_cpu,% core,context,uniterm,0.0,0.0,0.0
+multiclient_3_idle_root_cpu,% core,context,herdr,1.08994869906123,1.0599508354842357,1.1032669519820766
+multiclient_3_idle_root_cpu,% core,context,tmux,0.006666311805867713,0.006666286993623976,0.0066663380194021534
+multiclient_3_idle_root_rss,KiB,context,uniterm,33780.0,33768.0,35796.0
+multiclient_3_idle_root_rss,KiB,context,herdr,68004.0,67872.0,68216.0
+multiclient_3_idle_root_rss,KiB,context,tmux,20384.0,20208.0,20404.0
+multiclient_3_input_to_visible,ms,context,uniterm,2.118676,2.1159974999999998,2.12508
+multiclient_3_input_to_visible,ms,context,herdr,4.1770325,4.1704235,4.1826345
+multiclient_3_input_to_visible,ms,context,tmux,2.1632714999999996,2.13029,2.1762259999999998
+multipane_16_idle_cohort_cpu,% core,context,uniterm,0.0,0.0,0.0
+multipane_16_idle_cohort_cpu,% core,context,herdr,1.1599399184025896,1.0999490501656721,1.1732743826625736
+multipane_16_idle_cohort_cpu,% core,context,tmux,0.003333154155131967,0.0,0.003333169552369879
+multipane_16_idle_cohort_rss,KiB,context,uniterm,93656.0,93400.0,93932.0
+multipane_16_idle_cohort_rss,KiB,context,herdr,112692.0,112356.0,112992.0
+multipane_16_idle_cohort_rss,KiB,context,tmux,81512.0,81308.0,81644.0
+multipane_16_idle_root_cpu,% core,context,uniterm,0.0,0.0,0.0
+multipane_16_idle_root_cpu,% core,context,herdr,1.1599399184025896,1.0999490501656721,1.1732743826625736
+multipane_16_idle_root_cpu,% core,context,tmux,0.003333154155131967,0.0,0.003333169552369879
+multipane_16_idle_root_rss,KiB,context,uniterm,22768.0,22516.0,22800.0
+multipane_16_idle_root_rss,KiB,context,herdr,41680.0,41636.0,41692.0
+multipane_16_idle_root_rss,KiB,context,tmux,10404.0,10292.0,10592.0
+multipane_process_count,processes,context,uniterm,18.0,18.0,18.0
+multipane_process_count,processes,context,herdr,18.0,18.0,18.0
+multipane_process_count,processes,context,tmux,18.0,18.0,18.0
+multipane_suite_shutdown,ms,context,uniterm,33.847512,28.437733,34.84805
+multipane_suite_shutdown,ms,context,herdr,306.317367,304.509813,306.483294
+multipane_suite_shutdown,ms,context,tmux,14.174869999999999,12.925799999999999,16.378766
+pane_close_recovery,%,context,uniterm,95.97198911974073,95.88269120184015,96.4836056076932
+pane_close_recovery,%,context,herdr,97.28135707465034,97.23052625641604,97.3029633406992
+pane_close_recovery,%,context,tmux,99.82619118969134,99.82611823959708,99.83211416236959
+pane_close_rss,KiB,context,uniterm,27236.0,26780.0,27324.0
+pane_close_rss,KiB,context,herdr,43716.0,43664.0,43740.0
+pane_close_rss,KiB,context,tmux,14916.0,14684.0,15044.0
+pane_memory_slope,KiB/pane,context,uniterm,4594.452941176471,4586.329411764706,4616.611764705883
+pane_memory_slope,KiB/pane,context,herdr,4680.052941176471,4646.564705882353,4685.611764705883
+pane_memory_slope,KiB/pane,context,tmux,4446.111764705883,4439.611764705883,4452.711764705882
+resize_storm_cpu,ms CPU,context,uniterm,19.999999999999574,19.999999999999574,30.00000000000025
+resize_storm_cpu,ms CPU,context,herdr,59.99999999999872,39.99999999999915,59.99999999999961
+resize_storm_cpu,ms CPU,context,tmux,10.000000000000231,9.999999999999787,20.000000000000018
+resize_storm_rss,KiB,context,uniterm,49132.0,49084.0,49136.0
+resize_storm_rss,KiB,context,herdr,52016.0,51884.0,52124.0
+resize_storm_rss,KiB,context,tmux,15968.0,15716.0,16000.0
+resize_storm_settle,ms,context,uniterm,9.090845999999999,8.914376,9.648733
+resize_storm_settle,ms,context,herdr,217.513024,216.66782,217.798161
+resize_storm_settle,ms,context,tmux,210.320617,207.133176,210.899741
+restart_ready,ms,context,uniterm,5.700297,5.234323,5.737202
+restart_ready,ms,context,herdr,39.627950000000006,35.640150000000006,47.830983
+restart_ready,ms,context,tmux,9.716366,9.579031,10.035956
+server_shutdown,ms,context,uniterm,27.291532,27.183834,31.3860855
+server_shutdown,ms,context,herdr,306.05716,305.1107,306.922732
+server_shutdown,ms,context,tmux,11.948736499999999,11.6806225,14.898241500000001
+terminal_output_ingest_rate,MiB/s,context,uniterm,21.135600841386395,21.021960047405635,22.65837268011977
+terminal_output_ingest_rate,MiB/s,context,herdr,19.701445474395427,19.59119231052836,19.81637586746056
+terminal_output_ingest_rate,MiB/s,context,tmux,15.358680743851806,15.084167438441046,15.508198191599943

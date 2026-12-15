@@ -1,0 +1,40 @@
+{
+  "harness_commit": "76026d6233515d1e568ba60f5837bbb529e626cb",
+  "harness_sha256": "983d99c24d18468970de25d8ac1efa7779520bca69420418a1932002143de30b",
+  "host": {
+    "os": "Omarchy Linux",
+    "kernel": "7.3.6-17-omarchy",
+    "cpu": "AMD Ryzen AI MAX+ 395",
+    "logical_cpus": 32,
+    "governor_at_setup": "powersave"
+  },
+  "products": {
+    "uniterm": {
+      "version": "uniterm 1.2.38",
+      "commit": "67300bebae93a2f8438ad3b1df1d2d663a8c2cc4",
+      "source_clean": false,
+      "binary_sha256": "aa13170a8035f82f21009711d67fa55d53e7b95c5a49135bbef94806b0a69c03",
+      "binary_bytes": 16198112,
+      "build": "cargo build --release --workspace --locked --offline",
+      "rustc": "rustc 1.96.0 (ac68faa20 2026-05-25)",
+      "input_digest": "f217986d516998b22a8c2209f2128abfc3b83ab753263cfcf5fa43301a398ef6"
+    },
+    "herdr": {
+      "version": "herdr 0.9.5",
+      "commit": "2ecf19a92fc3a7fff75b6ce3655ef04f4625ec01",
+      "source_clean": true,
+      "binary_sha256": "14d9e8bc8b4a9e0118d77c32266f76d461f09b40342eb23752960bd89f59929d",
+      "binary_bytes": 30285672,
+      "build": "Official Linux x86_64 release binary, v0.9.5"
+    },
+    "tmux": {
+      "version": "tmux 3.8a",
+      "commit": "f07aba2f99e150d262f28844c2ccd6a8a34fb809",
+      "source_clean": true,
+      "binary_sha256": "28e33a65ebb646f449e0bcd2379dc957d788fe5952a4b1410676f0836ae60314",
+      "binary_bytes": 1654072,
+      "build": "3.8a release tarball, default configure and make, GCC 16.2.1, system libevent 2.1.13 and ncurses 6.6",
+      "tarball_sha256": "fabf29af2d69e2760f3d07aed912f281907290a25ec4459e31e4b8cff154d0c9"
+    }
+  }
+}
