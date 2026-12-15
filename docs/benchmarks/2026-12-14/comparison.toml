@@ -1,0 +1,25 @@
+[comparison]
+title = "Terminal multiplexer comparison"
+seed = 0
+keep_workdirs = false
+
+[[contenders]]
+id = "uniterm"
+display_name = "uniterm"
+adapter = "uniterm"
+binary = "/path/to/contenders/release/ut"
+source = "/path/to/uniterm"
+
+[[contenders]]
+id = "herdr"
+display_name = "herdr"
+adapter = "herdr"
+binary = "/path/to/contenders/release/herdr"
+source = "/path/to/contenders/herdr-src"
+
+[[contenders]]
+id = "tmux"
+display_name = "tmux"
+adapter = "tmux"
+binary = "/path/to/contenders/release/tmux"
+source = "/path/to/contenders/tmux-src"
